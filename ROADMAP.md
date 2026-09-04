@@ -29,6 +29,14 @@ Public roadmap for mcp-canada — the MCP server for Canadian government data.
 
 ## In Progress
 
+### Federal Government Data
+
+| Module | Portal | Status |
+|--------|--------|--------|
+| CRTC | crtc.gc.ca | Planned — broadcasting/telecom decisions, spectrum licensing |
+| ISED (CIPO) | ised-isde.canada.ca | Planned — intellectual property: patents, trademarks, industrial designs |
+| Census | censusmapper.ca | Planned — Canadian census data and geography via CensusMapper API |
+
 ### Provincial Government Open Data
 
 Expanding from federal to provincial data. Each province/territory gets a module with CKAN/API discovery tools and curated high-value dataset tools.
